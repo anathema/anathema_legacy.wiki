@@ -1,1 +1,1 @@
-Welcome to the anathema wiki!
+[Missing Rules](https://github.com/anathema/anathema/wiki/Rules-Anathema-does-not-support)
