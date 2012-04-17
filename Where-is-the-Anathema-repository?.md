@@ -2,14 +2,10 @@
 
 The location of repository for Anathema depends on what platform and installer you use:
 
-1) Any OS, zip file, running the jar directly - *Extracted Zip Folder*\repository
+1. Any OS, zip file, running the jar directly - ``*Extracted Zip Folder*\repository``
+2. Windows Installer (installed for just you) - ``C:\Users\*username*\AppData\Local\Anathema\repository``
+3. Windows Installer (installed for all users) - ``C:\Program Files (x86)\Anathema\repository``
+4. Mac DMG file Install * - ``~/Library/Application Support/Anathema``
+5. Linux using the shell script to launch - ``~/.anathema/repository``
 
-2) Windows Installer (installed for just you) - C:\Users\*username*\AppData\Local\Anathema\repository
-
-3) Windows Installer (installed for all users) - C:\Program Files (x86)\Anathema\repository
-
-4) Mac DMG file Install * - ~/Library/Application Support/Anathema
-
-5) Linux using the shell script to launch - ~/.anathema/repository
-
-* If you're running OSX Lion, Apple hides the ~/Library folder by default. Open a Finder window, then type Cmd+Shift+G, then type in the above path to go directly to it.
+\* If you're running OSX Lion, Apple hides the ~/Library folder by default. Open a Finder window, then type Cmd+Shift+G, then type in the above path to go directly to it.
