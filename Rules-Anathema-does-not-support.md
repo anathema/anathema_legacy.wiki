@@ -8,6 +8,8 @@ Casteless Lunars are able to change their Caste after chargen.
 Anathema treats Linguistic Specialities as normal specialities.
 > Unlike other Abilities, characters may buy an unlimited number of specialties for Linguistics. Each specialty is a different dialect and allows the character to sound like a native speaker of that dialect.
 
+### Thaumaturgy: Core & various others
+
 ### Individual Charms
 
 * (Solar/Melee) "Thousand Arms Prana" refunds the cost of "Summoning the Loyal Steel". It can be worked around by manually entering an XP refund.
