@@ -1,4 +1,4 @@
-(Written by @curttasker on the White Wolf forum)
+(Written by @curttasker on the White Wolf forum)  
 The location of repository for Anathema depends on what platform and installer you use:
 
 1) Any OS, zip file, running the jar directly - *Extracted Zip Folder*\repository
