@@ -9,7 +9,7 @@ Anathema treats Linguistic Specialities as normal specialities.
 > Unlike other Abilities, characters may buy an unlimited number of specialties for Linguistics. Each specialty is a different dialect and allows the character to sound like a native speaker of that dialect.
 
 ### Variant Rules for changing Backgrounds: Scroll of Errata, p13f
-Anathema implements Method 1, charging XP for every Background. Method 2 is not available.
+Anathema implements Method 1, charging XP for every Background. Method 2 is not available.  
 This can be worked around by manually adjusting the XP gained/spent via the XP table.
 
 ### Individual Charms
