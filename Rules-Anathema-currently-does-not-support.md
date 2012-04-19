@@ -8,10 +8,12 @@ Casteless Lunars are able to change their Caste after chargen.
 Anathema treats Linguistic Specialities as normal specialities.
 > Unlike other Abilities, characters may buy an unlimited number of specialties for Linguistics. Each specialty is a different dialect and allows the character to sound like a native speaker of that dialect.
 
-### Thaumaturgy: Core & various others
-
 ### Individual Charms
 
 * (Solar/Melee) "Thousand Arms Prana" refunds the cost of "Summoning the Loyal Steel". It can be worked around by manually entering an XP refund.
 * (Solar/Melee) "Perfected Battle Array" automatically adjust the attunement costs of multiple weapons. It can be worked around by manually setting all but the highest to 1.
 * (Infernal/ED) There is no "Second Ebon Dragon Excellency", there is only the "Shadow Spite Curse".
+
+### Thaumaturgy: Core & various others
+
+### Merits & Flaws: Scroll of Heroes
