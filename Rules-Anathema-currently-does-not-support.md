@@ -14,6 +14,9 @@ Anathema treats Linguistic Specialities as normal specialities.
 * (Solar/Melee) "Perfected Battle Array" automatically adjust the attunement costs of multiple weapons. It can be worked around by manually setting all but the highest to 1.
 * (Infernal/ED) There is no "Second Ebon Dragon Excellency", there is only the "Shadow Spite Curse".
 
+### Free-for-all-expansion Charms for Solar Hero Style: Scroll of the Monk, p83.
+Anathema treats them as regular expansions, available only to Solars.
+
 ### Thaumaturgy: Core & various others
 
 ### Merits & Flaws: Scroll of Heroes
