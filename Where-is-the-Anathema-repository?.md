@@ -1,4 +1,4 @@
-> (Written by @curttasker on the White Wolf forum)  
+> Written by [@curttasker on the White Wolf forum](http://forums.white-wolf.com/default.aspx?g=posts&m=1344344#post1344344)  
 
 The location of repository for Anathema depends on what platform and installer you use:
 
