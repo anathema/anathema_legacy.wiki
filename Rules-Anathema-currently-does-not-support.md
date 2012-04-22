@@ -21,6 +21,8 @@ This can be worked around by manually adjusting the XP gained/spent via the XP t
 ### Free-for-all-expansion Charms for Solar Hero Style: Scroll of the Monk, p83
 Anathema treats them as regular expansions, available only to Solars.
 
+### Fivefold Harmonic Adapter, Wonders of the Lost Age, p. 57
+
 ### Thaumaturgy: Core & various others
 
 ### Merits & Flaws: Scroll of Heroes
