@@ -16,6 +16,7 @@ This can be worked around by manually adjusting the XP gained/spent via the XP t
 
 * (Solar/Melee) "Thousand Arms Prana" refunds the cost of "Summoning the Loyal Steel". It can be worked around by manually entering an XP refund.
 * (Solar/Melee) "Perfected Battle Array" automatically adjust the attunement costs of multiple weapons. It can be worked around by manually setting all but the highest to 1.
+* (Solar/Melee) "Perfect Blade Aegis" gives static boni to DVs. 
 * (Infernal/ED) There is no "Second Ebon Dragon Excellency", there is only the "Shadow Spite Curse".
 * (Infernal/Infernal Monster Style) The various "Akuma only" charms are available to all Green Sun Princes.
 
