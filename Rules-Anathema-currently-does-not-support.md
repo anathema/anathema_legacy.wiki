@@ -19,6 +19,7 @@ This can be worked around by manually adjusting the XP gained/spent via the XP t
 * (Solar/Melee) "Perfect Blade Aegis" gives static boni to DVs. 
 * (Infernal/ED) There is no "Second Ebon Dragon Excellency", there is only the "Shadow Spite Curse".
 * (Infernal/Infernal Monster Style) The various "Akuma only" charms are available to all Green Sun Princes.
+* (Infernal/Malfeas) "Scar-Writ Saga Shield" doesn't add to soak.
 
 ### Free-for-all-expansion Charms for Solar Hero Style: Scroll of the Monk, p83
 Anathema treats them as regular expansions, available only to Solars.
