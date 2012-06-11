@@ -12,6 +12,10 @@ Anathema treats Linguistic Specialities as normal specialities.
 Anathema implements Method 1, charging XP for every Background. Method 2 is not available.  
 This can be worked around by manually adjusting the XP gained/spent via the XP table.
 
+### Equipment
+* Flat out Trait buffs, e.g. the Crown of Thunders from Wonders of the Lost Age
+* Weapons that grant attacks based on non-standard Traits, e.g. (Infernal) Mind Hand Mainpulation or (Sorcery) Spirit Sword.
+
 ### Individual Charms
 
 * (Solar/Melee) "Thousand Arms Prana" refunds the cost of "Summoning the Loyal Steel". It can be worked around by manually entering an XP refund.
