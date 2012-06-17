@@ -7,6 +7,9 @@
 ### Casteless Lunars are able to gain a Caste later on: Lunars, p119
 Casteless Lunars are able to change their Caste after chargen.
 
+### Lunars favoring Dexterity learning Martial Arts Charms: Scroll of Errata
+Anathema does not discount Martial Arts Charms for Lunars favoring Dexterity.
+
 ### Linguistics Specialties: Core, p110
 Anathema treats Linguistic Specialities as normal specialities.
 > Unlike other Abilities, characters may buy an unlimited number of specialties for Linguistics. Each specialty is a different dialect and allows the character to sound like a native speaker of that dialect.
