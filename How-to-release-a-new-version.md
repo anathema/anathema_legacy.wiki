@@ -4,7 +4,7 @@
 4.  Run `gradlew buildWindowsInstaller` for the Windows installer
 5.  Run `gradlew -b macApplication.gradle buildMacApplication` and
 6.  `gradlew -b macDmg.gradle buildDmgOnMacOS` to create the Mac .dmg.
-7.  Post all 3 releases to sourceforge in a new version folder (example: Anathema 4.2.1)
+7.  Post all 3 releases to sourceforge in a new version folder (example: Anathema 4.2.0 Whitewall)
 8. Tag all releases properly on sourceforge (descriptions and OS checkboxes)
 9. Run `git tag -a vA.b.c -mVersion A.b.c` to tag the version and 
 10. `git push --tags` to publish the tag to the main repository.  
