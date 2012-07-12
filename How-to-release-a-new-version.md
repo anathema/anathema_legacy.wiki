@@ -1,3 +1,4 @@
+> Windows users, please note that you *must* run these scripts from the git bash.
 1. Change the version numbers and version name in [gradle.properties]((https://github.com/anathema/anathema/blob/master/gradle.properties)
 2. Run ``gradlew clean release tag upload`` to do a clean build of all release artifacts, tag the release on github, and upload the release artifacts to sourceforge. [Requires contributor status on github.com/anathema and release manager status on sourceforge.net/projects/anathema]
 3. Tag all releases properly on sourceforge (descriptions and OS checkboxes) [Requires release manager status on sourceforge.net/projects/anathema]
