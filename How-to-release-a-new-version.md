@@ -3,8 +3,8 @@
 3. Set download descriptions and OS checkboxes for the new files on sourceforge
 
 ##### Notes
-- `tag` and `version` require contributor status on [github.com/anathema](github.com/anathema)
-- `upload` and the ability to set download descriptions and OS checkboxes requires release manager status on [sourceforge.net/projects/anathem](sourceforge.net/projects/anathema)
+- `tag` and `version` require contributor status on [github.com/anathema](http://github.com/anathema)
+- `upload` and the ability to set download descriptions and OS checkboxes requires release manager status on [sourceforge.net/projects/anathem](http://sourceforge.net/projects/anathema)
 - `tag` uses your git repository's `origin` login url, and will prompt you for any necessary credentials.  If your `origin` is a forked copy, you will have to manually push your tags to anathema. (Assuming anathema is your `upstream` remote, then: `git push upstream --tags`)
 - `upload` uses ssh key-auth and will prompt you for any necessary credentials.  [Here](https://sourceforge.net/account/ssh) is where you can set your key on sourceforge.
 
