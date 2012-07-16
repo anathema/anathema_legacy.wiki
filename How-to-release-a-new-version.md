@@ -1,8 +1,14 @@
 1. Run `gradlew version` to change the version number and name (this command cannot be chained together with other commands).
-2. Run `gradlew clean release tag upload` to do a clean build of all release artifacts, tag the release on github, and upload the release artifacts to sourceforge. [Requires contributor status on github.com/anathema and release manager status on sourceforge.net/projects/anathema]
-3. Tag all releases properly on sourceforge (descriptions and OS checkboxes) [Requires release manager status on sourceforge.net/projects/anathema]
+2. Run `gradlew clean release tag upload` to do a clean build of all release artifacts, tag the release on github, and upload the release artifacts to sourceforge.
+3. Set download descriptions and OS checkboxes for the new files on sourceforge
 
-Afterwards, you may want to 
+##### Notes
+- `tag` and `version` require contributor status on [github.com/anathema](github.com/anathema)
+- `upload` and the ability to set download descriptions and OS checkboxes requires release manager status on [sourceforge.net/projects/anathem](sourceforge.net/projects/anathema)
+- `tag` uses your git repository's `origin` login url, and will prompt you for any necessary credentials.  If your `origin` is a forked copy, you will have to manually push your tags to anathema. (Assuming anathema is your `upstream` remote, then: `git push upstream --tags`)
+- `upload` uses ssh key-auth and will prompt you for any necessary credentials.  [Here](https://sourceforge.net/account/ssh) is where you can set your key on sourceforge.
+
+### Advertising the Release
 * Create a forum post advertising the new version on the [white wolf forums](http://forums.white-wolf.com/default.aspx?g=topics&f=17).
 * Create a new post on [anathema.github.com](http://anathema.github.com) describing some of the salient features of the new release.  
 * Announce the release on our [Google+ page](https://plus.google.com/100081329725550540811/posts).
