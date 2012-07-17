@@ -80,7 +80,7 @@ Here is an example of what the content of that file should look like:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-  <spelllist xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="Spells.xsd">
+<spelllist xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="Spells.xsd">
   <spell circle="Celestial" id="Celestial.CleansingTheLand">
     <cost>
       <essence cost="30+"/>
