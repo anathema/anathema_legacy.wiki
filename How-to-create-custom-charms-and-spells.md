@@ -25,27 +25,27 @@ Here is an example of what the content of that file should look like:
 <?xml version="1.0" encoding="utf-8"?>
 <?xml-stylesheet type="text/xsl" href="../charmreview-xmlns.xsl"?>
 <charmlist xmlns="http://anathema.sourceforge.net/charms">
-	<!-- Example Custom Charm -->
-	<charm id="Solar.PeerlessCustomizationMethodology" exalt="Solar" group="Craft">
-		<prerequisite>
-			<trait id="Craft" value="4" />
-			<essence value="3" />
-            <charmReference id="Solar.CraftsmanNeedsNoTools" />
-		</prerequisite>
-		<cost>
-			<essence cost="1" text="per awesome custom Charm"/>
-		</cost>
-		<duration duration="Instant" />
-		<!-- For other durations, use the attributes "until" and "type/amount".-->
-		<!-- duration amount="1" type="scene"/-->
-		<!-- duration until="event"/-->
-		<charmtype type="Simple" />
-		<charmAttribute attribute="Native" visualize="true" />
-		<charmAttribute attribute="Shaping" visualize="true" />
-		<!-- For Martial Arts, make sure to add a charmAttribute denoting the Charms level, like-->
-		<!-- charmAttribute attribute="Celestial" /-->
-		<source source="Custom" />
-	</charm>
+  <!-- Example Custom Charm -->
+  <charm id="Solar.PeerlessCustomizationMethodology" exalt="Solar" group="Craft">
+    <prerequisite>
+      <trait id="Craft" value="4" />
+      <essence value="3" />
+      <charmReference id="Solar.CraftsmanNeedsNoTools" />
+    </prerequisite>
+    <cost>
+      <essence cost="1" text="per awesome custom Charm"/>
+    </cost>
+    <duration duration="Instant" />
+    <!-- For other durations, use the attributes "until" and "type/amount".-->
+    <!-- duration amount="1" type="scene"/-->
+    <!-- duration until="event"/-->
+    <charmtype type="Simple" />
+    <charmAttribute attribute="Native" visualize="true" />
+    <charmAttribute attribute="Shaping" visualize="true" />
+    <!-- For Martial Arts, make sure to add a charmAttribute denoting the Charms level, like-->
+    <!-- charmAttribute attribute="Celestial" /-->
+    <source source="Custom" />
+  </charm>
 </charmlist>
 ```
 
@@ -80,14 +80,14 @@ Here is an example of what the content of that file should look like:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
-<spelllist xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="Spells.xsd">
-<spell circle="Celestial" id="Celestial.CleansingTheLand">
-<cost>
-<essence cost="30+"/>
-</cost>
-<target target="TouchedShadowland"/>
-<source edition="SecondEdition" source="Custom" page="0"/>
-</spell>
+  <spelllist xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="Spells.xsd">
+  <spell circle="Celestial" id="Celestial.CleansingTheLand">
+    <cost>
+      <essence cost="30+"/>
+    </cost>
+    <target target="TouchedShadowland"/>
+    <source edition="SecondEdition" source="Custom" page="0"/>
+  </spell>
 </spelllist>
 ```
 
