@@ -1,4 +1,4 @@
-Anathema currently supports custom charms through manual entry of charm data files, using the same format that we use to provide the data in our plugins. At this time, we do not support modification to canon charms, only adding new custom charms.
+Anathema currently supports custom charms and spells through manual entry of data files, using the same format that we use to provide the data in our plugins. At this time, we do not support modification to canon charms or spells, only adding new custom ones.
 
 Please be advised that it is quite possible to create bogus data files that confuse or break the application. The onus of not bricking Anathema is on you. :)
 
