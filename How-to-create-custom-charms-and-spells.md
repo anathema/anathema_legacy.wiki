@@ -6,7 +6,11 @@ In that case, please read Anathema's error message most closely and make sure to
 
 To make use of this feature, find your Anathema repository folder, and create a subdirectory under it called 'custom'. For each custom charm you wish to add, there are two files you will need to be concerned with: One for the charm data itself, and one for labeling it in the application.
 
-# Charm data file
+---
+
+# Custom Charms
+
+## Data File
 
 You will need to create a plaintext XML file, that has the following filename pattern:
 
@@ -50,8 +54,7 @@ The possible values of the fields above should be mostly self-explanatory for si
 You can place multiple 'charm' tags, with all of the relevant information,
 within the charmlist.
 
-
-# Charm label file
+## Label file
 
 Next, create a ".properties" file, like "Custom_Charms.properties". The name is not important. You only need one such file, and it will be able to service all of your charm data XMLs.
 
@@ -63,7 +66,11 @@ If you wish to include a pre-loaded description of the charm, include an additio
 
     Solar.PeerlessCustomizationMethodology.Description=This Charm permits Peerless Crafting of Custom Charms.
 
-# Spell data file
+---
+
+# Custom Spells
+
+## Data File
 
 You will need to create a plaintext XML file, that has the following filename pattern:
 
@@ -84,7 +91,7 @@ Here is an example of what the content of that file should look like:
 </spelllist>
 ```
 
-# Spell label file
+## Label file
 
 Next, create a ".properties" file, like "Spells_Custom_Sorcery.properties". The name is not important. You only need one such file, and it will be able to service all of your spell data XMLs.
 
@@ -94,4 +101,4 @@ Within this file, you will need a single line to provide the label to be used fo
 
 If you wish to include a pre-loaded description of the spell, include an additional line, along the lines of the following:
 
-    Celestial.CleansingTheLand.Description=This spell cleanses the land
+    Celestial.CleansingTheLand.Description=This spell cleanses the land.
