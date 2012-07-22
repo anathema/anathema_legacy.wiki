@@ -5,6 +5,7 @@ Most of the files are pulled from the windows install, but the [makensis](http:/
 ### Build Instructions:
 - Download the NSIS 2.46 source code [here](http://sourceforge.net/projects/nsis/files/NSIS%202/2.46/nsis-2.46-src.tar.bz2/download)
 - Requires [scons](http://www.scons.org/) to be installed by whatever means you choose.
+- scons requires python to be installed to run, NSIS requires gcc and g++ to be installed to compile.
 - Compile makensis using this: `scons SKIPSTUBS=all SKIPPLUGINS=all SKIPUTILS=all SKIPMISC=all NSIS_CONFIG_CONST_DATA_PATH=no PREFIX=. install-compiler`
 
 Once the makensis binary has been compiled, it needs to be added to `Development_Distribution/Windows/Binaries/NSIS/bin_*osAbbreviationHere*`
