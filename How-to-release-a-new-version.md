@@ -1,5 +1,5 @@
 1. Run `gradlew version` to change the version number and name (this command cannot be chained together with other commands).
-2. Run `gradlew clean release tag upload` to do a clean build of all release artifacts, tag the release on github, and upload the release artifacts to sourceforge.
+2. Run `gradlew clean release releaseAsUpdate tag upload` to do a clean build of all release artifacts, publish the result to the auto-update-server, tag the release on github, and upload the release artifacts to sourceforge.
 3. Set download descriptions and OS checkboxes for the new files on sourceforge
 
 ##### Notes
