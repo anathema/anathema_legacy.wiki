@@ -1,6 +1,8 @@
 1. Run `gradlew version` to change the version number and name (this command cannot be chained together with other commands).
 2. Run `gradlew clean publishAsFullVersion publishAsUpdate tag` to do a clean build of all release artifacts, publish the result to the server and tag the release on github.
 
+(If you have the necessary permissions, just push the button on the server. It will do the rest.)
+
 ##### Notes
 - `tag` and `version` require contributor status on [github.com/anathema](http://github.com/anathema)
 - Both `publish`-tasks require you to be registered on our download server.
