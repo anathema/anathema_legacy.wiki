@@ -1,3 +1,6 @@
+> This page introduces the very basics of custom Charms and Spells.  
+> We have some additional info on [Generic Charms and subeffects](https://github.com/anathema/anathema/wiki/Generic-Charms-with-Subeffects)
+
 Anathema currently supports custom charms and spells through manual entry of data files, using the same format that we use to provide the data in our plugins. At this time, we do not support modification to canon charms or spells, only adding new custom ones.
 
 Please be advised that it is quite possible to create bogus data files that confuse or break the application. The onus of not bricking Anathema is on you. :)
@@ -51,8 +54,7 @@ Here is an example of what the content of that file should look like:
 
 The possible values of the fields above should be mostly self-explanatory for simple purposes. While many more complicated options exist, such as creating OR charm prerequisites, we strongly encourage you to save us some sanity and try cracking open our JAR files to look at our data files for reference before seeking help.
 
-You can place multiple 'charm' tags, with all of the relevant information,
-within the charmlist.
+You can place multiple 'charm' tags, with all of the relevant information, within the charmlist.
 
 ## Label file
 
