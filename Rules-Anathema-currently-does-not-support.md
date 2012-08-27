@@ -31,6 +31,8 @@ This can be worked around by manually adjusting the XP gained/spent via the XP t
 * (Infernal/Infernal Monster Style) The various "Akuma only" charms are available to all Green Sun Princes.
 * (Infernal/Malfeas) "Scar-Writ Saga Shield" doesn't add to soak.
 
+### [Charms that semi-permanently lighten armor](https://github.com/anathema/anathema/issues/272), they can be worked around by adding a new item with the greater cost and lesser penalty.
+
 ### Free-for-all-expansion Charms for Solar Hero Style: Scroll of the Monk, p83
 Anathema treats them as regular expansions, available only to Solars.
 
