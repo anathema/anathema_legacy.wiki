@@ -40,4 +40,4 @@ Anathema treats them as regular expansions, available only to Solars.
 
 ### Thaumaturgy: Core & various others
 
-### Merits & Flaws: Scroll of Heroes
+### [Merits & Flaws](https://github.com/anathema/anathema/issues/275): Scroll of Heroes
