@@ -5,9 +5,7 @@ It also helps to address common problems and other fast-moving targets that pop-
 
 
 ## I came here to 
-**[[contribute|Contributing]]**
-**[[customize|Customizing]]**
-**[[solve a problem|Solutions]]**
+| **[[contribute|Contributing]]** | **[[customize|Customizing]]** | **[[solve a problem|Solutions]]** |
 
 
 ## Need help?
