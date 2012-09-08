@@ -10,3 +10,7 @@ Here's how to get started:
     If you want to First Edition, you need to branch from v3.1.2: ``git checkout -b YOURBRANCHNAME v3.1.2``
 
 In case you feel at home in the eclipse IDE, here's a [more detailed guide](http://anathema.github.com/development_guide.html) to get you started.
+
+#### Things to watch out for
+Please don't commit any binaries.  
+   While working with Anathema, the program will create some additional files in the repository. Please don't commit those.
