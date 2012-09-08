@@ -3,7 +3,7 @@
 _Basics_  
 [[Contributors' Quickstart]]  
 [[Developing Anathema with Eclipse]]  
-[[Some notes on translations|Things to watch out for when translating Anathema]]
+[[Some notes on translations|Things to watch out for when translating Anathema]]  
 [[How to release a new version]]  
 
 _Technical Stuff_  
