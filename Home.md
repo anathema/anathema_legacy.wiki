@@ -1,7 +1,7 @@
 Welcome to the Anathema wiki.
 
 This wiki is a resource for **developers** and **tinkerers**.
-It also helps to address common problems and other fast-moving targets that pop-up regularly.
+It also helps to address **common problems** and other fast-moving targets that pop-up regularly.
 
 
 ## I came here to 
