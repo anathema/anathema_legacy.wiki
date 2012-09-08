@@ -12,5 +12,5 @@ Here's how to get started:
 In case you feel at home in the **eclipse IDE**, here's a [[more detailed guide|Developing Anathema with Eclipse]] to get you started.
 
 #### Things to watch out for
-Please don't commit any binaries.  
+_Please don't commit any binaries._
    While working with Anathema, the program will create some additional files in the repository. Please don't commit those.
