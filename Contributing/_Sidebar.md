@@ -1,6 +1,11 @@
 **[[Contributing]]**
 
-[[How to compile NSIS for POSIX systems]]  
-[[How to release a new version]]  
-[[Internal Workings of the Anathema Repository]]  
+_Basics_  
+[[Contributors' Quickstart]]  
+[[Developing Anathema with Eclipse]]  
 [[Some notes on translations|Things to watch out for when translating Anathema]]
+[[How to release a new version]]  
+
+_Technicalitites_
+[[How to compile NSIS for POSIX systems]]  
+[[Internal Workings of the Anathema Repository]]  
