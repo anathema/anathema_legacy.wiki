@@ -9,7 +9,7 @@ Here's how to get started:
     The [help on Forks](http://help.github.com/fork-a-repo/) tells you how.
     If you want to First Edition, you need to branch from v3.1.2: ``git checkout -b YOURBRANCHNAME v3.1.2``
 
-In case you feel at home in the *eclipse IDE*, here's a [[more detailed guide|Developing Anathema with Eclipse]] to get you started.
+In case you feel at home in the **eclipse IDE**, here's a [[more detailed guide|Developing Anathema with Eclipse]] to get you started.
 
 #### Things to watch out for
 Please don't commit any binaries.  
