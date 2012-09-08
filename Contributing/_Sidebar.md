@@ -6,6 +6,6 @@ _Basics_
 [[Some notes on translations|Things to watch out for when translating Anathema]]
 [[How to release a new version]]  
 
-_Technicalitites_
+_Technicalitites_  
 [[How to compile NSIS for POSIX systems]]  
 [[Internal Workings of the Anathema Repository]]  
