@@ -1,0 +1,12 @@
+You want to contribute something? Great news!
+
+Here's how to get started:
+
+1. [Install git](http://help.github.com/set-up-git-redirect)
+2. [Fork Anathema and clone it to your PC](http://help.github.com/fork-a-repo/)  
+3. [Prepare Anathema for your IDE of choice](https://github.com/anathema/anathema#readme)
+4. To make things easier down the road, create a branch to work on. 
+    The [help on Forks](http://help.github.com/fork-a-repo/) tells you how.
+    If you want to First Edition, you need to branch from v3.1.2: ``git checkout -b YOURBRANCHNAME v3.1.2``
+
+In case you feel at home in the eclipse IDE, here's a [more detailed guide](http://anathema.github.com/development_guide.html) to get you started.
