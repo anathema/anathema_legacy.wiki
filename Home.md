@@ -6,10 +6,12 @@ It also helps to address common problems and other fast-moving targets that pop-
 
 ## I came here to 
 
-| **[[contribute|Contributing]]** | **[[customize|Customizing]]** | **[[solve a problem|Solutions]]** |
+* **[[contribute to Anathema|Contributing]]** 
+* **[[customize Anathema to my needs|Customizing]]** 
+* **[[solve a problem|Solutions]]**
 
 
 
 ## Need help?
 
-Contact us at anathema-development@groups.google.com or join our [Group](https://groups.google.com/forum/?fromgroups#!forum/anathema-development).
+Contact us at anathema-development@groups.google.com or join our [group](https://groups.google.com/forum/?fromgroups#!forum/anathema-development).
