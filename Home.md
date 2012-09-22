@@ -7,7 +7,7 @@ Finally, it helps to address **common problems** and other fast-moving targets t
 
 ## I came here to 
 
-* **[[learn about Anathema|Guide]]
+* **[[learn about Anathema|Guide]]**
 * **[[contribute to Anathema|Contributing]]** 
 * **[[customize Anathema to my needs|Customizing]]** 
 * **[[solve or report a problem|Solutions]]**
