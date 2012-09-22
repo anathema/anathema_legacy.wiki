@@ -1,0 +1,75 @@
+### How do I get there?
+Equipment creation is handled outside of specific characters. Objects created are available to all characters.  
+To do so, select 'Start Equipment Database' from the Extras menu.
+
+##### Note
+Freshly added objects will only show up in characters that are opened after the object was created. To see the object in an open character, click the "Refresh" button in the character's equipment screen.
+
+##### Why do I have to do it myself
+For copyright reasons, Anathema ships with a very limited database, so you will have to fill it yourself.  
+
+### Equipment Concepts
+Everything a character can own is represented by an "object". Objects have a name, description and are made of one or more of the magical materials.
+Each object has any number of statistics, representing its use in melee combat, as armor or its Essence consumption.
+
+
+### Equipment Screen Breakdown
+[[/Guide/images/Equipment.png]]
+
+The equipment database screen above consists of three parts and a set of buttons. To the left of the panel, there is a list of all the objects in the database.
+In the center of the screen, buttons offer the means for general control - creating, saving and deleting objects. 
+The right side is filled with the working area, where objects can be edited one at a time.
+
+The working area is composed of two parts, "Basics" (top), where the object's overall details are handled, and "Stats" (bottom), where statistics can be added to the object. 
+
+To create a new object, you need to explicitly instruct the program to do so by clicking the "Create object" button (top button, showing a blank page). To edit an existing object, select it from the list to the left. 
+
+Though the database is designed to check for changes and warn you if some or all could be lost due to your actions, you should save your progress regularly.
+
+### Simple Objects
+The most simple objects consist of a name and optional description. (Don't worry about the composition and material boxes now, they will described in the "Artifacts" section below.) Once both are entered, you can save your item via the "save" button in the middle of the screen.
+
+##### Simple Objects on the character sheet.
+As these objects are neither weapons nor armor, they will be printed in the Possessions area of the character sheet.
+
+### Basic Objects - Handling stats
+Basic objects venture a step further by sporting some kind of combat stats. 
+
+To add stats, create your item as before, but instead of saving it and be done, look at the "stats" section next. 
+There, you first will have to select the ruleset you want to add stats for from the combobox. Now you are ready to add stats to the object. 
+
+Select the green + button from the stat controls at the bottom of the page to open the stat creation dialog. There, choose the type of statistics you want to add to your item. The next screens will allow you enter the various stats of the object.  You can also change the name for the set of statistics, which should only be necessary if you plan on adding multiple stats. Pressing 'Finish' will add the stats to the list in the working area.
+
+You can remove existing stats via the '-' icon, and edit them using the pencil button on the right of the row. Thus, you can make changes without starting over.
+
+##### Named stats on the character sheet.
+A stat-set's name will only be displayed on the character sheet if you change it or if the item has multiple stat-sets.
+
+### Complex Objects - Multiple stats
+You can create more complex objects by creating the base object as normal, then adding additional sets of stats.   
+
+This method allows you to create multi-use objects like the Fighting Gauntlet, which can be used to Punch or Clinch by adding two sets of Close Combat stats (called "Punch" and "Clinch", to prevent confusion).
+
+There is no limit to the complexity of objects created this way. You should well be able to even create warstriders with various weapons and armour statistics. 
+
+### Artifacts
+Once you get beyond making mundane weapons and armor, you enter the complex realm of artifacts. Artifacts differ from mundane objects in their material composition, fittingly indicated by the "composition" box.
+
+Moreover, the only take full effect when you add a set of 'Artifac Stats' and detail their attunement cost.
+
+Apart from "No material", you can make your artifact consist of 'Single Material, Variable', 'Single Material, Fixed', 'Compound' materials or 'Malfean Materials'.  
+
+##### Single Material, Variable
+This is the basic option for run-of-the-mill artifacts like those listed in the core book. Choosing it tells the program that this is not a unique object but a class of artifacts. Thus, it will assume that the object receives the defaut boni granted by the magical material, and will automatically add them once the object is equipped.
+
+Going through the steps described previously, you can select the specific object's material just before adding it to your character. The program defaults to your characters preferred material.
+  
+##### Single Material, Fixed
+This option is used to make artifacts that are only available in one Magical Material (selected from the "Material" box to the lower right of the "basics" section).
+
+The program assumes that there are special boni involved, and you will need to add the boni (if any) for the magical material when entering the stats for the object. Just selecting the Magical Material will not add the appropriate bonus' to the object.
+
+##### Compound
+Compound objects are made from more then one Magical Material. Generally, they do neither grant bonus the same way objects made from only one material do, nor are they restricted to only one type of exalt.  
+
+Special boni and powers offered by these objects will have to be noted in the object's description or calculated into their statistics.

@@ -12,8 +12,9 @@
 [[Charm Cascades]]  
 [[Series and Notes]]
 [[Character Management]]
+[[Making Equipment]]
 
-**Solutions to commons issues**
+**Solutions to common issues**
 
 [[Anathema and OS X's Gatekeeper|How to get Anathema working in Mountain Lion]]  
 [[Undo automatic updates|How to revert to the originally installed version]]  
