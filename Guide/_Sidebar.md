@@ -21,5 +21,5 @@
 **Various**
 
 [[Unsupported Rules|Rules Anathema currently does not support]]  
-[[Where is the Anathema repository]]
+[[Where is the Anathema repository]]  
 [[How to get a detailed error message]]
