@@ -20,6 +20,6 @@
 
 **Various**
 
-[[Rules Anathema currently does not support]]  
+[[Unsupported Rules|Rules Anathema currently does not support]]  
 [[Where is the Anathema repository]]
 [[How to get a detailed error message]]
