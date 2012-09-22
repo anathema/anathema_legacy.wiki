@@ -1,1 +1,1 @@
-[[Home]] *|* [[Contributing]] *|* [[Customizing]] *|* [[Guide]]
+[[Home]] *|* [[Contributing]] *|* [[Guide]]
