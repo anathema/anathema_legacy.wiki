@@ -2,6 +2,9 @@
 You probably did this already.  
 In case you are still wondering, please point your browser at [our download page](http://anathema.github.com/downloads), and follow the instructions there to get the latest version for your system.
 
+##### First Edition, Power Combat and Second Edition
+All current versions of Anathema deal with the latest rules only. If your game uses older rules, use the second link on the download page.
+
 ### Installation
 This step differs depending on your system.
 If you have the zip, you can just unpack it to an empty directory while keeping paths intact.
