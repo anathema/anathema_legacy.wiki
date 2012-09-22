@@ -10,7 +10,7 @@
 
 [[Basic Concepts]]  
 [[Charm Cascades]]  
-[[Series and Notes]]
+[[Series and Notes]]  
 [[Character Management]]
 [[Making Equipment]]
 
