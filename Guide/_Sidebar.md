@@ -14,7 +14,7 @@
 
 **Solutions to commons issues**
 
-[[Anathema and Mountain Lion's Gatekeeper|How to get Anathema working in Mountain Lion]]  
+[[Anathema and OS X's Gatekeeper|How to get Anathema working in Mountain Lion]]  
 [[Undo automatic updates|How to revert to the originally installed version]]  
 [[Changing repository broke Anathema|I have changed my repository folder and Anathema stopped working]]  
 
