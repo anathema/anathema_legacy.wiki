@@ -11,6 +11,7 @@
 [[Basic Concepts]]  
 [[Charm Cascades]]  
 [[Series and Notes]]
+[[Character Management]]
 
 **Solutions to commons issues**
 
