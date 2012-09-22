@@ -1,4 +1,4 @@
-This guide aims to explain the various intricacies of using Anathema, and hopes to address the most common problems of using Anathema.
+This guide aims to explain the various intricacies of using Anathema, and hopes to address the most common problems.
 
 The guide currently focuses on those features of Anathema dealing with the bookkeeping aspects of Exalted. All you need is basic familiarity with your computer and the Exalted rules. Copies of the books might come in handy at times, but should not be necessary for understanding.
 
