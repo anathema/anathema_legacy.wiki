@@ -11,7 +11,7 @@
 [[Basic Concepts]]  
 [[Charm Cascades]]  
 [[Series and Notes]]  
-[[Character Management]]
+[[Character Management]]  
 [[Making Equipment]]
 
 **Solutions to common issues**
