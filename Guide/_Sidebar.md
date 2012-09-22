@@ -1,3 +1,5 @@
+[[Guide Home]]
+
 **Setup**
 
 [[System Requirements]]  
