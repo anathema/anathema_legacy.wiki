@@ -1,4 +1,5 @@
-** Setup **
+**Setup**
+
 [[System Requirements]]  
 [[Download Installation and Launch]]  
 [[Setting your Preferences]]
