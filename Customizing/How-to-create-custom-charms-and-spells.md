@@ -7,7 +7,7 @@ Please be advised that it is quite possible to create bogus data files that conf
 
 In that case, please read Anathema's error message most closely and make sure to run your XML through [xmlvalidation.com](http://xmlvalidation.com) (or even use a proper XML editor) before asking for support. (In other words, please do your homework.)
 
-To make use of this feature, find your Anathema repository folder, and create a subdirectory under it called 'custom'. For each custom charm you wish to add, there are two files you will need to be concerned with: One for the charm data itself, and one for labeling it in the application.
+To make use of this feature, find your Anathema repository folder, and create a subdirectory under it called ``custom``. For each custom charm you wish to add, there are two files you will need to be concerned with: One for the charm data itself, and one for labeling it in the application.
 
 ---
 
