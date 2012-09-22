@@ -1,4 +1,4 @@
-[[Guide Home]]
+[[Guide Home|Guide]]
 
 **Setup**
 
