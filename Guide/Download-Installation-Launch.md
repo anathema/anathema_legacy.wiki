@@ -14,7 +14,8 @@ Once more, steps differ.
 * With the Mac OS or Windows flavor, you should have a link in your applications folder or start menu.
 * Regardless of your installation, you can launch the program from the command line through ``java -jar anathema.jar``.
 
-Regardless of the options you chose, Anathema will now load. After a momentary wait, the splash screen will appear, shortly after to be replaced by the ![main window][MainWindow.png].
+Regardless of the options you chose, Anathema will now load. After a momentary wait, the splash screen will appear, shortly after to be replaced by the main window.
 
 ### Congratulations!
 Anathema is now ready to use. Go ahead, fool around! Enter all your favourite characters! Create a new one while you're at it!
+[[/Guide/images/MainWindow.png]]
