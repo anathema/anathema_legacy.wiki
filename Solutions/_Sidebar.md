@@ -6,4 +6,5 @@
 [[Where is the Anathema repository]]
 
 **Error Reports**
+
 [[How to get a detailed error message]]
