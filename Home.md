@@ -8,7 +8,7 @@ It also helps to address **common problems** and other fast-moving targets that 
 
 * **[[contribute to Anathema|Contributing]]** 
 * **[[customize Anathema to my needs|Customizing]]** 
-* **[[solve a problem|Solutions]]**
+* **[[solve or report a problem|Solutions]]**
 
 
 
