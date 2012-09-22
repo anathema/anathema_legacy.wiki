@@ -21,3 +21,5 @@ The charm cascades support various operations to change your point of view:
 ### Filtering
 To the right of the selection boxes, a button offers filtering options.  
 Clicking it reveals a dialog where you can control which Charms will appear by selecting sourcebooks or various other options.
+
+[[/Guide/images/CharmCascades.png]]
