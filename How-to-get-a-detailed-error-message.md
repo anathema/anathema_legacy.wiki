@@ -5,4 +5,6 @@ Here is how:
 
 1. Locate the folder where you installed Anathema in the Windows Explorer
 2. ``Shift``+``Right Click`` the folder and select "Open Command Window Here" from the context menu.
-3. Launch Anathema via ``java -jar anathema.jar`` and confirm with Enter.
+3. Launch Anathema via ``java -jar anathema.jar`` and confirm with ``Enter``.
+
+On Linux, you probably know how to open a terminal and navigate around. Step 3 should be all you need.
