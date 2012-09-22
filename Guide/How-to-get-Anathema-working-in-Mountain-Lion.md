@@ -1,7 +1,5 @@
 We're still working on a way to deal with [Gatekeeper](http://support.apple.com/kb/HT5290), a new security feature turned on by default in Mountain Lion.  The following instructions are hopefully temporary, and we'll have it worked out by the next release.
 
----
-
 ### If you downloaded Anathema within 12 hours of release:
 - Likely it has not been signed with a Developer ID yet; You will see the following message:
 ![](http://dl.dropbox.com/u/85352/Exalted/anathema_mountain_lion.png)
