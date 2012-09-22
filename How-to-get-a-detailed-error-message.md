@@ -1,0 +1,8 @@
+In certain scenarios, Anathema does not tell you what is up, but just silently ceases to work.
+
+If you encounter such a problem and want to tell us about it, it is really helpful if you go the extra mile to produce a more detailed error message. 
+Here is how:
+
+1. Locate the folder where you installed Anathema in the Windows Explorer
+2. SHIFT + RIGHT-CLICK the folder and select "Open Command Window Here" from the context menu.
+3. Launch Anathema via "java -jar anathema.jar" and confirm with Enter.
