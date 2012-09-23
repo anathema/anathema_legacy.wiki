@@ -14,3 +14,7 @@ In case you feel at home in the **eclipse IDE**, here's a [[more detailed guide|
 #### Things to watch out for
 _Please don't commit any binaries._  
    While working with Anathema, the program will create some additional files in the repository. Please don't commit those.
+
+_Please stick to our formatting._  
+  Changing indentation and line endings just for the thrill of it makes it really hard to assess you changes.
+  There are format settings for eclipse and IntelliJ IDEA in the ``Development_Miscellaneous`` folder.
