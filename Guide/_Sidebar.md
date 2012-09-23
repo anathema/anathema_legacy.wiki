@@ -1,4 +1,4 @@
-[[Users' Guide Home|Guide]]
+[[Users' Guide Home|Guide]]  
 [[Contributors' Guide Home|Contributing]]
 
 **Setup**
