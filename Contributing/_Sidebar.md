@@ -1,5 +1,4 @@
-[[Contributors' Guide Home|Contributing]]  
-[[Users' Guide Home|Guide]]
+[[Contributors' Guide|Contributing]]  
 
 **Basics**
 
@@ -12,3 +11,5 @@
 
 [[How to compile NSIS for POSIX systems]]  
 [[Internal Workings of the Repository]]  
+
+**[[Switch to Users' Guide|Guide]]**
