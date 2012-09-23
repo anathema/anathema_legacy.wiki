@@ -1,5 +1,4 @@
-[[Users' Guide Home|Guide]]  
-[[Contributors' Guide Home|Contributing]]
+[[Users' Guide|Guide]]  
 
 **Setup**
 
@@ -33,3 +32,5 @@
 [[Unsupported Rules|Rules Anathema currently does not support]]  
 [[Where is the Anathema repository]]  
 [[How to get a detailed error message]]
+
+**[[Switch to Contributors' Guide|Contributing]]**
