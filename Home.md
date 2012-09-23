@@ -4,7 +4,7 @@ They also help to address **common problems** and similar fast-moving targets th
 ## I came here to 
 
 * **[[learn about Anathema, to solve problem, or to customize the program|Guide]]**
-* **[[learn how to contribute to Anathema|Contributing]]** 
+* **[[learn how to contribute to Anathema|Contributors' Guide]]** 
 
 ## Need help?
 
