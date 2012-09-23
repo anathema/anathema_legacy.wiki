@@ -33,4 +33,4 @@
 [[Where is the Anathema repository]]  
 [[How to get a detailed error message]]
 
-**[[Switch to Contributors' Guide|Contributing]]**
+**[[Switch to Contributors' Guide|Contributors' Guide]]**
