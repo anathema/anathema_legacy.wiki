@@ -1,4 +1,5 @@
-[[Contributing Home|Contributing]]
+[[Contributors' Guide Home|Contributing]]  
+[[Users' Guide Home|Guide]]
 
 **Basics**
 
