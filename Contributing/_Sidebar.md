@@ -10,6 +10,6 @@
 **Technical Stuff**
 
 [[How to compile NSIS for POSIX systems]]  
-[[Internal Workings of the Repository]]  
+[[Internal Workings of the Repository|Internal Workings of the Anathema Repository]]  
 
 **[[Switch to Users' Guide|Guide]]**
