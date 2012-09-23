@@ -1,1 +1,1 @@
-[[Home]] *|* [[Users' Guide]] *|* [[Contributors' Guide]] 
+[[Home]] *|* [[Users' Guide|Guide]] *|* [[Contributors' Guide]] 
