@@ -1,4 +1,4 @@
-Anathema's character sheet only shows the generic powers each character type posses, but doesn't contain the specific powers granted to each caste.  
+Anathema's character sheet only shows the generic powers each character type possess, but doesn't contain the specific powers granted to each caste.  
 This section illustrates how to get the anima powers for each of the castes on your sheets.
 
 ### First, a file
