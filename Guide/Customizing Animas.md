@@ -8,5 +8,6 @@ Inside it, place a file called ``customAnima.properties``.
 ### Then, some content
 
 To define an effect, edit your new file, adding one line per caste.  
+Each line looks like this: ``[Key]=[Value]``.
 The line's ``[Key]`` is created from the pattern ``Sheet.AnimaPower.[Caste/Aspect].SecondEdition``, where ``[Caste/Aspect]`` is replaced with the character's caste (capitalized, to give "Twilight" instead of "twilight").
 The line's ``[Value]`` is probably an abbreviated version of the rules from the book. Experiment to make it fit the available space!
