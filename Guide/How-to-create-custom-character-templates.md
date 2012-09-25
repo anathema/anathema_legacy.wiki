@@ -1,4 +1,4 @@
-First, nab a splat's template as given in the link. Either browse around github (https://github.com/anathema/anathema/blob/master/Character_Solar/resources/data/template/Character_Solar_default.xml, for example), or check inside the .tar files in Anathema's lib folder.
+First, nab a splat's template as given in the link. Either browse around github ([Character_Solar_default.xml](https://github.com/anathema/anathema/blob/master/Character_Solar/resources/data/template/Character_Solar_default.xml), for example), or check inside the .tar files in Anathema's lib folder.
 
 Once you've found the template you're going to base yours off of, create a folder named "custom" inside Anathema's repository. Copy your xml file into {repository}/custom, and change the final part of the filename to something unique. It should end up like {repository}/custom/Character_Solar_MyTemplate.xml.
 
