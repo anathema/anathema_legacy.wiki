@@ -9,11 +9,9 @@ In that case, please read Anathema's error message most closely and make sure to
 
 To make use of this feature, find your Anathema repository folder, and create a subdirectory under it called ``custom``. For each custom charm you wish to add, there are two files you will need to be concerned with: One for the charm data itself, and one for labeling it in the application.
 
----
+### Custom Charms
 
-# Custom Charms
-
-## Data File
+##### Data File
 
 You will need to create a plaintext XML file, that has the following filename pattern:
 
@@ -56,7 +54,7 @@ The possible values of the fields above should be mostly self-explanatory for si
 
 You can place multiple 'charm' tags, with all of the relevant information, within the charmlist.
 
-## Label file
+###### Label file
 
 Next, create a ".properties" file, like "Custom_Charms.properties". The name is not important. You only need one such file, and it will be able to service all of your charm data XMLs.
 
@@ -68,11 +66,9 @@ If you wish to include a pre-loaded description of the charm, include an additio
 
     Solar.PeerlessCustomizationMethodology.Description=This Charm permits Peerless Crafting of Custom Charms.
 
----
+### Custom Spells
 
-# Custom Spells
-
-## Data File
+##### Data File
 
 You will need to create a plaintext XML file, that has the following filename pattern:
 
@@ -93,7 +89,7 @@ Here is an example of what the content of that file should look like:
 </spelllist>
 ```
 
-## Label file
+##### Label file
 
 Next, create a ".properties" file, like "Spells_Custom_Sorcery.properties". The name is not important. You only need one such file, and it will be able to service all of your spell data XMLs.
 
