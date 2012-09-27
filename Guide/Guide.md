@@ -2,4 +2,5 @@ This guide aims to explain the various intricacies of using Anathema. It hopes t
 
 To get started, all you need is basic familiarity with your computer and the Exalted rules. Copies of the books might come in handy at times, but should not be necessary for understanding.
 
-If you have questions, suggestions or find a section of the text to be in error, don't hesitate to [[contact us|Home]].
+If you find a mistake, feel free to fix it! Find something missing? Add it!
+Of course, if you have any questions about the any part of Anathema, you can always contact us on the usual forums, on our [issue tracker](github.com/anathema/anathema/issues) or on our [mailing list](https://groups.google.com/forum/?fromgroups#!forum/anathema-development).
