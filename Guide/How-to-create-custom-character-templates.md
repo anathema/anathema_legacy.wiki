@@ -7,5 +7,3 @@ Now, up up the XML file. Notepad should do in Windows, or UltraEdit for Mac. Or 
 In the first line, change `subtemplate="default"` to `subtemplate="MyTemplate"`, same as you did in the filename. Now make whatever other changes to the template you'd like, hit save.
 
 Voila! Load up Anathema and check the splats. It'll appear as ##CharacterGenerator.Templates.Splat.MyTemplate##
-
-If you have any questions about the process, please contact us on the usual forums, on our [issue tracker](github.com/anathema/anathema/issues) or on our [mailing list](https://groups.google.com/forum/?fromgroups#!forum/anathema-development).
