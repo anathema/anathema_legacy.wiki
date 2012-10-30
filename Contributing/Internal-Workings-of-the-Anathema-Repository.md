@@ -74,9 +74,9 @@ There are many more PreferencesElements that all use `SYSTEM_PREFERENCES.get(KEY
 
 - Java Preferences - The implementation of the actual storage for Preferences depends on the platform, and OS version.
     - **Mac OS X 10.7.3** stores them in a file called `~/Library/Preferences/com.apple.java.util.prefs.plist`.
-![](http://dl.dropbox.com/u/85352/Exalted/anathema_preferences_mac.png)
+![](https://dl.dropbox.com/u/85352/Exalted/anathema_preferences_mac.png)
     - **Windows 7** stores the preferences in the registry under `HKEY_CURRENT_USER\Software\JavaSoft\Prefs\`
-![](http://dl.dropbox.com/u/85352/Exalted/anathema_preferences_win.png)
+![](https://dl.dropbox.com/u/85352/Exalted/anathema_preferences_win.png)
 
 ## Summary
 
