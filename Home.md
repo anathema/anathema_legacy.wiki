@@ -3,8 +3,8 @@ They also help to address **common problems** and similar fast-moving targets th
 
 ## I came here to 
 
-* **[[learn about Anathema, to solve problem, or to customize the program|Guide]]**
-* **[[learn how to contribute to Anathema|Contributors' Guide]]** 
+* **[[Learn about Anathema, to solve problem, or to customize the program|Guide]]**
+* **[[Learn how to contribute to Anathema|Contributors' Guide]]** 
 
 ## Need help?
 
