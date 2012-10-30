@@ -23,7 +23,7 @@
 
 **Troubleshooting**
 
-[[Anathema and OS X's Gatekeeper|How to get Anathema working in Mountain Lion]]  
+[[Anathema and OS X's Gatekeeper|How to get Anathema working on Mac with Gatekeeper (10.7.5 and up)]]  
 [[Undo automatic updates or reinstall|How to revert to the originally installed version]]  
 [[Changing repository broke Anathema|I have changed my repository folder and Anathema stopped working]]  
 [[How to get a detailed error message]]
