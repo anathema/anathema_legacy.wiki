@@ -15,7 +15,8 @@ Anathema is written in the Java programming language.  As of Anathema 5.0.0, we 
 ## Uninstalling Java
 
 #### Mac
-- [Java 6](http://apple.stackexchange.com/questions/24131/uninstalling-java-on-lion) Note that Java6 is built-in to many macs, and removing it isn't for the feint of heart.  Do this at your own peril.
+- [Java 6 - Just the Browser Plugin](http://docs.oracle.com/javase/7/docs/webnotes/install/mac/mac-jre.html#uninstall)
+- [Java 6 - Everything](http://apple.stackexchange.com/questions/24131/uninstalling-java-on-lion) - Note that Java 6 is built-in to many macs, and removing it isn't for the feint of heart.  Do this at your own peril.
 - [Java 7](http://www.java.com/en/download/help/mac_uninstall_java.xml)
 
 #### Windows
