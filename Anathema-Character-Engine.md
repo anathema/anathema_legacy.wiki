@@ -5,7 +5,7 @@ The engine is not yet implemented, it is growing in the two ``Engine_`` modules:
 #### Basic concepts
 The engine models a character requires three different sets of entitites:
 
-####### Qualities
+###### Qualities
 **Qualities** represent the state of the character. They consist of an identifier and a value. Common examples of Qualities are Attributes and Abilities, e.g. _Strength = 4_.  
 Qualities are not limited to numeric values. They can represent items from the character's arsenal as well as an Intimacy toward another character.
 
