@@ -1,4 +1,4 @@
-This is a collection of design notes and thoughts on the Anathema Character Engine.
+This is a collection of design notes and thoughts on the Anathema Character Engine.  
 The engine is not yet implemented, it is growing in the two ``Engine_`` modules:
 ``Engine_Character`` is a generic engine for modelling characters in roleplaying games, while ``Engine_Exalted`` provides a sample implementation for Exalted.
 
