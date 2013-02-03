@@ -32,6 +32,7 @@ Here is an example of what the content of that file should look like:
       <trait id="Craft" value="4" />
       <essence value="3" />
       <charmReference id="Solar.CraftsmanNeedsNoTools" />
+      <charmAttributeRequirement attribute="ExcellencyCraft" count="1"/>
     </prerequisite>
     <cost>
       <essence cost="1" text="per awesome custom Charm"/>
