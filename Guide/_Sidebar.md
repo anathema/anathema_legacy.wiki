@@ -18,6 +18,7 @@
 
 [[Custom Charms and Spells|How to create custom charms and spells]]  
 [[Custom Generics with Subeffects|Generic Charms with Subeffects]]  
+[[Custom Charm Durations|Charm Durations]]
 [[Custom Character Templates|How to create custom character templates]]  
 [[Caste Anima Powers on the sheet|Customizing Animas]]
 
