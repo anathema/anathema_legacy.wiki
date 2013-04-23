@@ -13,6 +13,7 @@
 [[Series and Notes]]  
 [[Character Management]]  
 [[Making Equipment]]
+[[Import, Export, Deletion and Duplication|RepositoryManager]]
 
 **Customizing**
 
