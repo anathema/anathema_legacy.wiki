@@ -12,7 +12,7 @@
 [[Charm Cascades]]  
 [[Series and Notes]]  
 [[Character Management]]  
-[[Making Equipment]]
+[[Making Equipment]]  
 [[Import, Export, Deletion and Duplication|RepositoryManager]]
 
 **Customizing**
