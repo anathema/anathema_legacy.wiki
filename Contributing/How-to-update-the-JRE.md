@@ -3,5 +3,7 @@
 3. Unpack both and repackage them as Zips
 4. Put both Zips on the build server.
 5. Update the main build.gradle
-===What then???===
+
+How to get it going on OS X?
+==============================
 6. On a Mac, run ``gradlew extractMacJRE``
