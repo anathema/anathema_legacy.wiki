@@ -10,6 +10,7 @@
 **Technical Stuff**
 
 [[How to compile NSIS for POSIX systems]]  
-[[Internal Workings of the Repository|Internal Workings of the Anathema Repository]]  
+[[Internal Workings of the Repository|Internal Workings of the Anathema Repository]]
+[[How to update the JRE]]
 
 **[[Switch to Users' Guide|Guide]]**
