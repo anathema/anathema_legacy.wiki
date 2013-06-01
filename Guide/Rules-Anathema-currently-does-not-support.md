@@ -30,6 +30,8 @@ This can be worked around by manually adjusting the XP gained/spent via the XP t
 * (Infernal/ED) There is no "Second Ebon Dragon Excellency", there is only the "Shadow Spite Curse".
 * (Infernal/Infernal Monster Style) The various "Akuma only" charms are available to all Green Sun Princes.
 * (Infernal/Malfeas) "Scar-Writ Saga Shield" doesn't add to soak.
+* (Lunar) "Flawless Attribute Focus" does not add the option to learn Attribute specialties.
+* (Terrestrial) "Swallowing the Lotus Root" does not add discounts
 
 ### [Charms that semi-permanently lighten armor](https://github.com/anathema/anathema/issues/272)
 They can be worked around by adding a new item with the greater cost and lesser penalty.
@@ -42,3 +44,6 @@ Anathema treats them as regular expansions, available only to Solars.
 ### Thaumaturgy: Core & various others
 
 ### [Merits & Flaws](https://github.com/anathema/anathema/issues/275): Scroll of Heroes
+
+### Fair Folk
+### Alchemicals
