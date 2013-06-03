@@ -1,9 +1,19 @@
+#### For Windows
 1. Download the Windows 32-bit JRE
-2. Download the OS X 64-bit JRE
-3. Unpack both and repackage them as Zips
-4. Put both Zips on the build server.
-5. Update the main build.gradle
+3. Unpack it 
+4. Repack it as a .zip
+4. Put the .zip in the Maven Repository on the build server
+5. Update the pom.xml
 
-How to get it going on OS X?
+#### For Mac
 ==============================
-6. On a Mac, run ``gradlew extractMacJRE``
+1. Download and install the OSX JDK on a Mac
+5. Update the main build.gradle
+2. run ``gradlew extractMacJRE`` to create the JRE zip file
+3. Put the Zip on the build server
+
+
+#### When both are done
+5. Update the main build.gradle
+5. On any machine, run ``gradlew clean release``
+5. Check the result.
