@@ -9,7 +9,8 @@
 1. Download and install the OSX JDK on a Mac
 5. Update the main build.gradle but don't push it yet
 2. run ``gradlew extractMacJRE`` to create the JRE zip file
-3. Put the Zip on the build server
+4. Put the .zip in the Maven Repository on the build server
+5. Update the pom.xml
 
 #### When both are done
 5. Update the main build.gradle and push it
