@@ -47,3 +47,5 @@ Anathema treats them as regular expansions, available only to Solars.
 
 ### Fair Folk
 ### Alchemicals
+### Dragon Kings
+### Mountain Folk
