@@ -11,6 +11,7 @@
 
 [[How to compile NSIS for POSIX systems]]  
 [[Internal Workings of the Repository|Internal Workings of the Anathema Repository]]  
-[[How to update the JRE]]
+[[How to update the JRE]]  
+[[How to start a new update train]]
 
 **[[Switch to Users' Guide|Guide]]**
