@@ -3,7 +3,7 @@ Reasons for this range from dropped rules, i.e. we decide to stop supporting an 
  
 To make this happen
 ===================
-1. Switch the URL of the downloads. 
+1. Switch the URL of the downloads.   
 Currently, updates are hosted at http://anathema.butatopanto.de:8081/updates/, and simply offering later versions at another URL like http://anathema.butatopanto.de:8081/updates2/ would effectively hide them from the update-mechanism.
 
 2. Tell current users.  
