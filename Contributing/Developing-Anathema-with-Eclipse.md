@@ -29,7 +29,7 @@ II. Install Eclipse & download/run Anathema
 10.  On the next screen you need to specify the directory where you want to download Anathema (preferably an empty directory).
 11.  Click finish and wait for Anathema to be downloaded.
 12.  Once Anathema was downloaded you should see a new node (starting with "master" if you have not specified otherwise) in the "Git Repositories" window.
-12. Open a terminal window in the Anathema directory and run ``gradlew eclipseProject eclipseClasspath eclipseJdt``.
+12. Open a terminal window in the Anathema directory and run ``gradlew eclipse``.
 13.  Right click on this node and select "Import projects...".
 14.  On the appearing window select "Import Existing Projects" and click next.
 15.  On the next screen select all the projects in the list and leave "Add project to working sets" unchecked.
