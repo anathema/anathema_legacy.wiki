@@ -8,6 +8,10 @@ In the first line, change `subtemplate="default"` to `subtemplate="MyTemplate"`,
 
 Voila! Load up Anathema and check the splats. It'll appear as ``##CharacterGenerator.Templates.Splat.MyTemplate##``
 
+### More samples
+If you are looking for more examples, you can look them up here on github:
+On the [search page](https://github.com/anathema/anathema/find/Anathema_2e), type (e.g.) "Lunar" to find all files with that word in its name.
+
 ### References to other files
 Within the original file, you'll find references to other files, like `` <abilityGroups uses="template/SolarAbilityGroup2nd.template"/>``, as reference to [this file](https://github.com/anathema/anathema/blob/Anathema_2e/Character_Solar/resources/data/template/SolarAbilityGroup2nd.template). You can keep those references if they suit you, or define their content inline in your own file by replacing the uses-expression with (e.g.):
 
