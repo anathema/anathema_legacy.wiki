@@ -27,6 +27,7 @@ Here is an example of what the content of that file should look like:
 <?xml-stylesheet type="text/xsl" href="../charmreview-xmlns.xsl"?>
 <charmlist xmlns="http://anathema.sourceforge.net/charms">
   <!-- Example Custom Charm -->
+  <!-- Everything between the exclamation mark !-- and the final two dashes -- is a comment, intended to clarify the goings-on. If it's an example, remove the comment markers to activate it.-->
   <charm id="Solar.PeerlessCustomizationMethodology" exalt="Solar" group="Craft">
     <prerequisite>
       <trait id="Craft" value="4" />
@@ -38,7 +39,7 @@ Here is an example of what the content of that file should look like:
       <essence cost="1" text="per awesome custom Charm"/>
     </cost>
     <duration duration="Instant" />
-    <!-- For other durations, use the attributes "until" and "type/amount".-->
+    <!-- For other durations, use the attributes "until" and "type/amount" instead.-->
     <!-- duration amount="1" type="scene"/-->
     <!-- duration until="event"/-->
     <charmtype type="Simple" />
