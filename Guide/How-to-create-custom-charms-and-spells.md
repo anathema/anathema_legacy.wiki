@@ -21,6 +21,7 @@ You will need to create a plaintext XML file, that has the following filename pa
 (Type) = This should be one of the character types (i.e., Solar, Lunar, etc), or "Knack", or "MartialArts".
 (Label) = Doesn't matter what this is, it is just a unique identifier to help you keep your charms sorted.
 
+### Example Charm Document
 Here is an example of what the content of that file should look like:
 
 ```xml
@@ -38,11 +39,13 @@ Here is an example of what the content of that file should look like:
     </prerequisite>
     <cost>
       <essence cost="1" text="per awesome custom Charm"/>
+      <willpower cost="1"/>
     </cost>
     <duration duration="Instant" />
     <!-- For other durations, use the attributes "until" and "type/amount" instead.-->
     <!-- duration amount="1" type="scene"/-->
     <!-- duration until="event"/-->
+    <!-- duration duration="Permanent" />
     <charmtype type="Simple" />
     <charmAttribute attribute="Native" visualize="true" />
     <charmAttribute attribute="Shaping" visualize="true" />
@@ -52,6 +55,12 @@ Here is an example of what the content of that file should look like:
   </charm>
 </charmlist>
 ```
+
+Looking at this, you see the charm coded into a format that Anathema can understand. Most of the elements may show up only once - one Essence cost, one prerequisite block, one duration. 
+The obvious exception are the "Charm Attributes" (Keywords), that can appear any number of times.
+
+The example shows some possible variation for durations, so if you want to change the duration from Instant to something else, remove the original duration first, then type in the code for the one you want to have.  
+Remember to remove the comment marker (``!--`` at start, ``--`` at the end) to make your line take effect!
 
 The possible values of the fields above should be mostly self-explanatory for simple purposes. While many more complicated options exist, such as creating OR charm prerequisites, we strongly encourage you to save us some sanity and try cracking open our JAR files to look at our data files for reference before seeking help.
 
