@@ -45,7 +45,7 @@ Here is an example of what the content of that file should look like:
     <!-- For other durations, use the attributes "until" and "type/amount" instead.-->
     <!-- duration amount="1" type="scene"/-->
     <!-- duration until="event"/-->
-    <!-- duration duration="Permanent" />
+    <!-- duration duration="Permanent" /-->
     <charmtype type="Simple" />
     <charmAttribute attribute="Native" visualize="true" />
     <charmAttribute attribute="Shaping" visualize="true" />
