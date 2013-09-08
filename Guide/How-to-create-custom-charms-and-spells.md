@@ -1,5 +1,6 @@
 > This page introduces the very basics of custom Charms and Spells.  
-> We have some additional info on [Generic Charms and subeffects](https://github.com/anathema/anathema/wiki/Generic-Charms-with-Subeffects) and on [Charm Durations](https://github.com/anathema/anathema/wiki/Charm-Durations)
+> We have some additional info on [Generic Charms and subeffects](https://github.com/anathema/anathema/wiki/Generic-Charms-with-Subeffects) and on [Charm Durations](https://github.com/anathema/anathema/wiki/Charm-Durations)  
+> If you are new to XML, [this brief primer](http://myexperience.wikispaces.com/XML+Primer) might help.
 
 Anathema currently supports custom charms and spells through manual entry of data files, using the same format that we use to provide the data in our plugins. At this time, we do not support modification to canon charms or spells, only adding new custom ones.
 
