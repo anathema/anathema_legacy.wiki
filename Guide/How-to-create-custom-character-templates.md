@@ -1,3 +1,5 @@
+> If you are new to XML, [this brief primer](http://myexperience.wikispaces.com/XML+Primer) might help.
+
 First, nab a splat's template as given in the link. Either browse around github ([Default Solars](https://github.com/anathema/anathema/blob/Anathema_2e/Character_Solar/resources/data/template/Character_Solar_default.xml), for example), or check inside the ``.jar`` files in Anathema's lib folder. (You can open those just as you would open a ``.zip``.)
 
 Once you've found the template you're going to base yours off of, create a folder named ``custom`` inside Anathema's repository. Copy your XML file into ``{repository}/custom``, and change the final part of the filename to something unique. It should end up like ``{repository}/custom/Character_Solar_MyTemplate.xml``.
