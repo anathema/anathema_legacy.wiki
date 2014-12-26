@@ -14,7 +14,7 @@
 [[How to update the JRE]]  
 [[How to start a new update train]]
 
-**Specifics**
+**Specifics**  
 [[How to add new Character Sheets]]  
 
 **[[Switch to Users' Guide|Guide]]**
