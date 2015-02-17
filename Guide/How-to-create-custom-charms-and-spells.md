@@ -42,8 +42,8 @@ Here is an example of what the content of that file should look like:
       <willpower cost="1"/>
     </cost>
     <duration duration="Instant" />
-    <!-- For other durations, use the attributes "until" and "type/amount" instead.-->
-    <!-- duration amount="1" type="scene"/-->
+    <!-- For other durations, use the attributes "until" and "unit/amount" instead.-->
+    <!-- duration amount="1" unit="scene"/-->
     <!-- duration until="event"/-->
     <!-- duration duration="Permanent" /-->
     <charmtype type="Simple" />
