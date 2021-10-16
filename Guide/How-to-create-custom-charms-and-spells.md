@@ -112,3 +112,5 @@ Within this file, you will need a single line to provide the label to be used fo
 If you wish to include a pre-loaded description of the spell, include an additional line, along the lines of the following:
 
     Celestial.CleansingTheLand.Description=This spell cleanses the land.
+
+Make sure to add labels for other IDs - new Groups/Martial Arts, etc.
