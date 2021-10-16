@@ -17,4 +17,4 @@ Charm.Amount.Staminax10=(Sta)x10
 ```
 Then, reference the duration as ``<duration amount="Staminax10" unit="tick"/>``
 
-For more examples, see our [main duration file](https://github.com/anathema/anathema/blob/master/Character_Main/resources/data/language/character/CharmDuration.properties).
+For more examples, see our [main duration file](https://github.com/anathema/anathema_legacy/blob/master/Character_Main/src/main/resources/data/language/character/CharmDuration.properties).
